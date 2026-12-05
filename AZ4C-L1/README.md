@@ -130,7 +130,7 @@ Use the submit link in your invitation email to send us the repository link and 
 
 ### Run the project
 
-From the repository root, use Python 3.10 or newer. On Windows PowerShell, run the commands below. Replace
+Open the AZ4C-L1 folder in your terminal and use Python 3.10 or newer. On Windows PowerShell, run the commands below. Replace
 `your.email@example.com` with the email address that received your invitation.
 
 ```powershell
