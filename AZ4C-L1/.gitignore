@@ -1,6 +1,0 @@
-canteen.db
-/data/*.csv
-/output/
-.venv/
-__pycache__/
-.pytest_cache/
