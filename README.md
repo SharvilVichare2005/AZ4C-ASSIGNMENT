@@ -30,6 +30,39 @@ A wrong answer here is worse than no answer: an employee who is told the wrong n
 
 Follow [the Windows setup](#run-on-windows) to generate your handbook and run the tests.
 
+## Folder structure
+
+```text
+.
+├── assistant/
+│   ├── __init__.py
+│   ├── qa.py                  # Main answer(question) entry point
+│   ├── handbook.py            # Handbook loading and section parsing
+│   ├── retrieval.py           # BM25 ranking and coverage scoring
+│   ├── extract.py             # Answer extraction from text and tables
+│   ├── guard.py               # Question filtering and splitting
+│   ├── text.py                # Tokenization and synonym expansion
+│   ├── llm.py                 # Optional model client
+│   └── llm_answer.py          # Optional model response and validation
+├── data/
+│   └── generate.py            # Generates the handbook and sample questions
+├── tests/
+│   ├── test_assistant.py      # Assistant behavior tests
+│   ├── test_sample.py         # Tests against generated sample questions
+│   ├── eval_set.py
+│   ├── holdout_set.py
+│   ├── blind_set.py
+│   ├── evaluate.py            # Answer evaluation
+│   └── compare_retrieval.py   # Retrieval benchmarks
+├── .gitignore
+├── conftest.py                # Pytest configuration
+├── requirements.txt
+├── RESEARCH.md                # Design decisions and evaluation results
+└── README.md
+```
+
+The setup command generates `data/handbook.md` and `data/sample_qa.json` locally. Git ignores both files.
+
 ## Step 1: research first (RESEARCH.md)
 
 Before you build, find out how this is usually done, and fill in `RESEARCH.md` (one page). Compare at least:
